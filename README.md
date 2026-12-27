@@ -16,22 +16,21 @@ Minor Planet Lab is an independent project created by Maria Wicher, an amateur a
 
 
 <a href="mailto:mariajozefinawicher@gmail.com">
-  <img src="https://pl.wikipedia.org/wiki/Plik:Gmail_Icon.png" width="32" height="32" alt="Email" />
+  <img width="32" height="32" alt="mail" src="https://github.com/user-attachments/assets/88a4a223-ff85-468b-aa0b-522e36d8de6d" />
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://x.com/RoksolanaKot">
-  <img src="ZASTAP_LINKIEM_X" width="32" height="32" alt="X" />
+  <img width="32" height="32" alt="X" src="https://github.com/user-attachments/assets/b0ef9bc2-e279-4bb3-a049-8637031ff5e6" />
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://bsky.app/profile/mariawicher.bsky.social">
-  <img src="ZASTAP_LINKIEM_BLUESKY" width="32" height="32" alt="Bluesky" />
+  <img width="32" height="32" alt="Bluesky" src="https://github.com/user-attachments/assets/d53facd1-c74c-4f46-b8fb-4356315ed488" />
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://www.facebook.com/profile.php?id=100011454534281">
-  <img src="ZASTAP_LINKIEM_FACEBOOK" width="32" height="32" alt="Facebook" />
+  <img width="32" height="32" alt="Facebook" src="https://github.com/user-attachments/assets/5e071d3d-5a2d-499e-83a3-50cebfe88371" />
 </a>
 
-[![Email](https://pl.wikipedia.org/wiki/Plik:Gmail_Icon.png)](mailto:mariajozefinawicher@gmail.com)
-[![X](https://shields.io)](https://x.com/RoksolanaKot)
-[![Bluesky](https://shields.io)](https://bsky.app/profile/mariawicher.bsky.social)
-[![Facebook](https://shields.io)](https://www.facebook.com/profile.php?id=100011454534281)
+
+
+
