@@ -11,6 +11,14 @@ Link to the application: https://minorplanetlab.streamlit.app/
 
 ## Features
 
+## Getting Started
+
+## Data Sources & Methodology
+
+## Running Locally
+
+## Citing MPL
+
 ## Contact
 Minor Planet Lab is an independent project created by Maria Wicher, an amateur astronomer, citizen scientist and science communicator based in Poland. If you notice any possible bugs, inaccuracies or have ideas for further improvement, feel free to contact me via email (mariajozefinawicher@gmail.com) or on my social media profiles (X, Bluesky or Facebook).
 
@@ -31,6 +39,7 @@ Minor Planet Lab is an independent project created by Maria Wicher, an amateur a
   <img width="32" height="32" alt="Facebook" src="https://github.com/user-attachments/assets/5e071d3d-5a2d-499e-83a3-50cebfe88371" />
 </a>
 
+## License
 
 
 
