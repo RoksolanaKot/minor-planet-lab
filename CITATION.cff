@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Wicher"
+  given-names: "Maria"
+  orcid: "https://orcid.org/0009-0005-9572-9164"
+title: "Minor Planet Lab"
+version: 1.0.0
+date-released: 2027-01-01
+url: "https://github.com/RoksolanaKot/minor-planet-lab"
