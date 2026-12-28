@@ -41,6 +41,6 @@ Minor Planet Lab is an independent project created by Maria Wicher, an amateur a
 
 ## License
 
-Minor Planet Lab is open source and licensed under the MIT license (see the LICENSE file for details). 
+Minor Planet Lab is open source and licensed under the MIT license (see the [LICENSE](https://github.com/RoksolanaKot/minor-planet-lab/blob/main/LICENSE) file for details). 
 
 
