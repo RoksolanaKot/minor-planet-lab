@@ -3829,3 +3829,20 @@ with about_tab:
             "https://github.com/RoksolanaKot/",
             use_container_width=True
         )
+
+
+from importlib.metadata import version, PackageNotFoundError
+
+packages = [
+    "streamlit",
+    "pandas",
+    "numpy",
+    "plotly",
+    "requests",
+]
+
+for package in packages:
+    try:
+        print(f"{package}=={version(package)}")
+    except PackageNotFoundError:
+        print(f"{package}: not installed")
