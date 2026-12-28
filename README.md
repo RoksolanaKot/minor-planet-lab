@@ -18,6 +18,7 @@ Link to the application: https://minorplanetlab.streamlit.app/
 ## Running Locally
 
 ## Citing MPL
+If you find Minor Planet Lab useful in your research, outreach or education, please cite it as described in CITATION.cff.
 
 ## Contact
 Minor Planet Lab is an independent project created by Maria Wicher, an amateur astronomer, citizen scientist and science communicator based in Poland. If you notice any possible bugs, inaccuracies or have ideas for further improvement, feel free to contact me via email (mariajozefinawicher@gmail.com) or on my social media profiles (X, Bluesky or Facebook).
@@ -40,7 +41,6 @@ Minor Planet Lab is an independent project created by Maria Wicher, an amateur a
 </a>
 
 ## License
-
-Minor Planet Lab is open source and licensed under the MIT license (see the [LICENSE](https://github.com/RoksolanaKot/minor-planet-lab/blob/main/LICENSE) file for details). 
+Minor Planet Lab is open source and licensed under the MIT License (see the [LICENSE](https://github.com/RoksolanaKot/minor-planet-lab/blob/main/LICENSE) file for details). 
 
 
