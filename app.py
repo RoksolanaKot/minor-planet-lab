@@ -3711,7 +3711,7 @@ with about_tab:
 
             Minor Planet Lab is an independent project developed to combine the analysis of small Solar System bodies with data science and interactive visualization. Using data from the Minor Planet Center (MPC) and NASA/JPL SBDB, I've developed an application featuring monthly analysis of minor planet discoveries (across the entire dataset or selected orbit types). The application provides statistical summaries, identifies extreme values and generates discovery rankings for both provisionally designated and numbered objects. It enables exploration of orbital and physical parameter distributions as well. Minor Planet Lab also features an interactive 3D Orbit Viewer, allowing users to visualize individual asteroids and selected groups. 
 
-            I’m always open to feedback, suggestions and discussions. If you notice any possible bugs, inaccuracies or have ideas for further improvement, I’d really appreciate hearing from you. Feel free to contact me via email (mariajozefinawicher[at]gmail.com) or on my social media profiles (X, Bluesky or Facebook).
+            I’m always open to feedback, suggestions and discussions. If you notice any possible bugs, inaccuracies or have ideas for further improvement, I’d really appreciate hearing from you. Feel free to contact me via email (mariajozefinawicher@gmail.com) or on my social media profiles (X, Bluesky or Facebook).
 
             """
         )
