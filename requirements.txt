@@ -1,5 +1,5 @@
-pandas
-numpy
-requests
-streamlit
-plotly
+pandas==3.1.2
+numpy==2.5.5
+requests==2.34.2
+streamlit==1.69.0
+plotly==7.3.0
