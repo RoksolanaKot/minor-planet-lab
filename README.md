@@ -10,17 +10,50 @@
 Link to the application: https://minorplanetlab.streamlit.app/
 
 ## Features
-- **Monthly Discovery Analysis** - Explore minor planet discoveries by month and year, using the full catalog of object discovered in the interval or filtering by selected object classes and orbital groups.
-- **Population Overview & Statistics** – View catalog summaries, data availability, and statistical information for the selected population.
+- **Monthly Discovery Analysis** - Explore minor planet discoveries by month and year, using the full catalog of objects discovered in the interval or filtering by selected object classes and orbital groups.
+- **Population Overview & Statistics** - View catalog summaries, data availability, and statistical information for the selected population.
 - **Discovery Rankings** - Create separate rankings for provisional discoveries by observatory (using initial observation) and numbered minor planets by credited discoverer (including WGSBN corrigenda).
 - **Orbital & Physical Parameter Analysis** - Explore distribution of minor planets and identify objects with extreme values of parameters - perihelion distance (q), aphelion distance (Q), absolute magnitude (H), semi-major axis (a), eccentricity (e) and inclination (i).
+- **Asteroid Profiles** - Look up objects in the monthly catalog and analyze their available parameters (including an individual 3D orbit viewer).
+- **Interactive Orbit Viewer** - View all objects discovered in the monthly interval or selected populations - Solar System "reference" frame, orbital class filters.
+- **CSV Data Export** - Download the filtered dataset or the full monthly catalog.
+
+All plots can be downloaded as PNG files.
 
 
 ## Getting Started
+The easiest way to use Minor Planet Lab is through the live web app (deployed on Streamlit Community Cloud) [here](https://minorplanetlab.streamlit.app/). No local installation is required. To start:  
+<br>
+**1. Select a time period** - choose a specific month and year (from 1800 to the current year).   
+<br>
+**2. Filter populations and orbital classes (optional)** - choose whether to analyze the full monthly catalog, or selected groups.  
+<br>
+**3. Explore the available tools** - described in the [Features](https://github.com/RoksolanaKot/minor-planet-lab/blob/main/README.md#features) section.  
+<br>
 
 ## Data Sources & Methodology
 
 ## Running Locally
+The application currently runs in Python 3.14.11.  
+<br>
+To run Minor Planet Lab locally, follow these steps:  
+<br>
+**1. Clone the repository**
+```bash
+git clone https://github.com/RoksolanaKot/minor-planet-lab.git
+cd minor-planet-lab
+```
+**2. Install requirements.txt with dependencies** 
+```bash
+pip install -r requirements.txt
+```
+**3. Run the application**
+```bash
+streamlit run app.py
+```
+
+The app should open in your default web browser - if not, copy and paste the local link from your terminal. Note that an internet connection is required to retrieve data from the MPC and JPL SBDB. 
+
 
 ## Citing MPL
 If you find Minor Planet Lab useful in your research, outreach or education, please cite it as described in CITATION.cff.
