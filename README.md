@@ -31,6 +31,9 @@ The easiest way to use Minor Planet Lab is through the live web app (deployed on
 **3. Explore the available tools** - described in the [Features](https://github.com/RoksolanaKot/minor-planet-lab/blob/main/README.md#features) section.  
 <br>
 
+<img width="1820" height="626" alt="Zrzut ekranu 2026-12-28 224950" src="https://github.com/user-attachments/assets/5e03bd47-7037-4093-b0a3-780547048d80" />
+
+
 ## Data Sources & Methodology
 
 ## Running Locally
