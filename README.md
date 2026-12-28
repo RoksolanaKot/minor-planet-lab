@@ -13,7 +13,7 @@ Link to the application: https://minorplanetlab.streamlit.app/
 - **Monthly Discovery Analysis** - Explore minor planet discoveries by month and year, using the full catalog of objects discovered in the interval or filtering by selected object classes and orbital groups.
 - **Population Overview & Statistics** - View catalog summaries, data availability, and statistical information for the selected population.
 - **Discovery Rankings** - Create separate rankings for provisional discoveries by observatory (using initial observation) and numbered minor planets by credited discoverer (including WGSBN corrigenda).
-- **Orbital & Physical Parameter Analysis** - Explore distribution of minor planets and identify objects with extreme values of parameters - perihelion distance (q), aphelion distance (Q), absolute magnitude (H), semi-major axis (a), eccentricity (e) and inclination (i).
+- **Orbital & Physical Parameter Analysis** - Explore the distributions of minor planets and identify objects with extreme parameter values - perihelion distance (q), aphelion distance (Q), absolute magnitude (H), semi-major axis (a), eccentricity (e) and inclination (i).
 - **Asteroid Profiles** - Look up objects in the monthly catalog and analyze their available parameters (including an individual 3D orbit viewer).
 - **Interactive Orbit Viewer** - View all objects discovered in the monthly interval or selected populations - Solar System "reference" frame, orbital class filters.
 - **CSV Data Export** - Download the filtered dataset or the full monthly catalog.
