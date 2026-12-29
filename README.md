@@ -48,7 +48,7 @@ Monthly catalogs are created using the MPC List API. Objects are assigned to a g
 Standard orbital classes are retrieved from the official MPC List API. Additional populations are identified using JPL SBDB data or approximate orbital-element ranges.
 - **Centaurs** are identified using the JPL orbit class `CEN`.
 - **Hildas**, **Hungarias** and **Phocaeas** are filtered using approximate ranges of semi-major axis (a), eccentricity (e), and inclination (i).
-<br>
+
 The Hilda filter identifies candidates in the 3:2 orbital resonance region with Jupiter (note that confirmation requires dynamical analysis). These additional orbital-group filters are still in beta (and may not be fully accurate).
 
 ### Discovery statistics and rankings
