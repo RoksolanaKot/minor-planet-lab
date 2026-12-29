@@ -38,9 +38,11 @@ The easiest way to use Minor Planet Lab is through the live web app (deployed on
 
 As mentioned, Minor Planet Lab combines and processes data from the Minor Planet Center (MPC) and JPL Small Body Database (JPL) - both sources provide complementary information used in the app.
 ### Data sources
-- **Minor Planet Center** -
+- **Minor Planet Center** - provides minor planet catalog data (with provisional and permanent designations of all objects), discovery records, observations and orbital classifications.
+- **JPL Small-Body Database (SBDB)**  - supplies single-epoch orbital elements, absolute magnitudes and additional object characteristics.
 
 ### Monthly catalogs & data processing
+Monthly catalogs are created using the MPC List API. Objects are assigned to a given month based on the half-month code (in the primary provisional designation). JPL SBDB records are retrieved through the SBDB Query API and matched to objects listed by MPC, using their provisional or numbered designations. MPC orbital parameters take precedence over JPL values (where available), JPL data is primarily used to supplement missing parameter values. The application preserves the distinction between MPC catalog values and the separate JPL orbital solutions used for visualization (Ω, ω and epoch).
 
 ### Orbital classes & population filters
 
