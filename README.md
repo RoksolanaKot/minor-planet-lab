@@ -45,6 +45,11 @@ As mentioned, Minor Planet Lab combines and processes data from the Minor Planet
 Monthly catalogs are created using the MPC List API. Objects are assigned to a given month based on the half-month code (in the primary provisional designation). JPL SBDB records are retrieved through the SBDB Query API and matched to objects listed by MPC, using their provisional or numbered designations. MPC orbital parameters take precedence over JPL values (where available), JPL data is primarily used to supplement missing parameter values. The application preserves the distinction between MPC catalog values and the separate JPL orbital solutions used for visualization (Ω, ω and epoch).
 
 ### Orbital classes & population filters
+Standard orbital classes are retrieved from the official MPC List API. Additional populations are identified using JPL SBDB data or approximate orbital-element ranges.
+- **Centaurs** are identified using the JPL orbit class `CEN`.
+- **Hildas**, **Hungarias** and **Phocaeas** are filtered using approximate ranges of semi-major axis (a), eccentricity (e), and inclination (i).
+<br>
+The Hilda filter identifies candidates in the 3:2 orbital resonance region with Jupiter (note that confirmation requires dynamical analysis). These additional orbital-group filters are still in beta (and may not be fully accurate).
 
 ### Discovery statistics and rankings
 
