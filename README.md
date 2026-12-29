@@ -31,7 +31,7 @@ The easiest way to use Minor Planet Lab is through the live web app (deployed on
 **3. Explore the available tools** - described in the [Features](https://github.com/RoksolanaKot/minor-planet-lab/blob/main/README.md#features) section.  
 <br>
 
-<img width="1820" height="626" alt="Zrzut ekranu 2026-12-28 224950" src="https://github.com/user-attachments/assets/5e03bd47-7037-4093-b0a3-780547048d80" />
+<img width="1820" height="626" alt="dashboard" src="https://github.com/user-attachments/assets/5e03bd47-7037-4093-b0a3-780547048d80" />
 
 
 ## Data Sources & Methodology
@@ -51,8 +51,9 @@ As mentioned, Minor Planet Lab combines and processes data from the Minor Planet
 ### Data retrieval & caching
 
 ### Limitations
-- Minor Planet Lab has not yet been fully optimized for mobile devices. Some interface elements, plots or other content may appear misaligned on smaller screens (or not display full functionality). 
-- Analysis of large number of objects simultaneously (particularly in the Orbit Viewer)
+- Minor Planet Lab has not yet been fully optimized for mobile devices. Some interface elements, plots or other content may appear misaligned on smaller screens (or not display correctly). 
+- Analysis of a large number of objects simultaneously (particularly in the Orbit Viewer) may exceed the app's RAM limit on Streamlit Community Cloud. This may cause lag and prevent data from rendering - reducing the number of displayed objects helps avoid these issues.
+- Newly numbered objects from recent Discovery Circumstances are indexed in the discovery ranking without discoverer or discovery site - the JSON file ( `numberedmps.json.gz` ) updates after the next Minor Planet Circular. 
 
 ## Running Locally
 The application currently runs in Python 3.14.11.  
