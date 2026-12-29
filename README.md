@@ -58,8 +58,19 @@ Discovery rankings are calculated separately for provisionally designated and nu
  
 - **Permanent designations** - discovery information is retrieved from the MPC `numberedmps.json.gz` file. Discoverer and site credits are obtained from dedicated fields (and supplemented by WGSBN corrigenda). Rankings are grouped by credited discoverer.
 
-### Orbit viewer
+### Orbit Viewer
+The Orbit Viewer uses orbital elements retrieved from JPL SBDB - semi-major axis ( `a` ), eccentricity ( `e` ), inclination ( `i` ), longitude of the ascending node ( `Ω` ) and argument of perihelion ( `ω` ).
+Each asteroid orbit is plotted using its object-specific JPL epoch (Julian Date, TDB) - ensuring a consistent set of elements for reconstructing individual orbits and selected populations.  
 
+The visualization has several limitations:  
+
+- It displays orbital shapes, not the current positions of asteroids along their orbits.
+
+- It does not simulate gravitational interactions or propagate orbits over time.
+
+- Planetary orbits serve as an illustrative reference frame (rather than precise ephemerides).
+
+- Only closed elliptical orbits ( `a > 0`, `0 ≤ e < 1` ) with complete orbital elements are displayed. Objects with incomplete data or parabolic and hyperbolic trajectories are excluded. 
 ### Data retrieval & caching
 Data is fetched directly from the MPC and JPL SBDB APIs. To reduce unnecessary requests and improve performance, results are cached for 24 hours. MPC requests are rate-limited to stay within API limits (up to 4 req/s - below the 5 req/s limit). Catalog data is fetched in paginated batches (up to 50,000 records) to handle large monthly populations.
 
