@@ -47,11 +47,16 @@ Monthly catalogs are created using the MPC List API. Objects are assigned to a g
 ### Orbital classes & population filters
 Standard orbital classes are retrieved from the official MPC List API. Additional populations are identified using JPL SBDB data or approximate orbital-element ranges.
 - **Centaurs** are identified using the JPL orbit class `CEN`.
-- **Hildas**, **Hungarias** and **Phocaeas** are filtered using approximate ranges of semi-major axis (a), eccentricity (e), and inclination (i).
+- **Hildas**, **Hungarias** and **Phocaeas** are filtered using approximate ranges of semi-major axis (a), eccentricity (e) and inclination (i).
 
 The Hilda filter identifies candidates in the 3:2 orbital resonance region with Jupiter (note that confirmation requires dynamical analysis). These additional orbital-group filters are still in beta (and may not be fully accurate).
 
 ### Discovery statistics and rankings
+Discovery rankings are calculated separately for provisionally designated and numbered minor planets. 
+
+- **Provisional designations** - MPC observational records are checked for the ADES discovery flag ( `disc` ), with the OBS80 discovery asterisk ( `*` ) used as a fallback. Observatory codes (`stn`) are matched to observatories through the MPC Observatory Codes API. Rankings are based on the observatory linked to the initial observation. 
+ 
+- **Permanent designations** - discovery information is retrieved from the MPC `numberedmps.json.gz` file. Discoverer and site credits are obtained from dedicated fields (and supplemented by WGSBN corrigenda). Rankings are grouped by credited discoverer.
 
 ### Orbit viewer
 
