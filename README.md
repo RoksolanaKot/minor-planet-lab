@@ -49,6 +49,7 @@ As mentioned, Minor Planet Lab combines and processes data from the Minor Planet
 ### Orbit viewer
 
 ### Data retrieval & caching
+Data is fetched directly from the MPC and JPL SBDB APIs. To reduce unnecessary requests and improve performance, results are cached for 24 hours. MPC requests are rate-limited to stay within API limits (up to 4 req/s - below the 5 req/s limit). Catalog data is fetched in paginated batches (up to 50,000 records) to handle large monthly populations.
 
 ### Limitations
 - Minor Planet Lab has not yet been fully optimized for mobile devices. Some interface elements, plots or other content may appear misaligned on smaller screens (or not display correctly). 
