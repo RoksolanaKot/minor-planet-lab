@@ -36,6 +36,24 @@ The easiest way to use Minor Planet Lab is through the live web app (deployed on
 
 ## Data Sources & Methodology
 
+As mentioned, Minor Planet Lab combines and processes data from the Minor Planet Center (MPC) and JPL Small Body Database (JPL) - both sources provide complementary information used in the app.
+### Data sources
+- **Minor Planet Center** -
+
+### Monthly catalogs & data processing
+
+### Orbital classes & population filters
+
+### Discovery statistics and rankings
+
+### Orbit viewer
+
+### Data retrieval & caching
+
+### Limitations
+- Minor Planet Lab has not yet been fully optimized for mobile devices. Some interface elements, plots or other content may appear misaligned on smaller screens (or not display full functionality). 
+- Analysis of large number of objects simultaneously (particularly in the Orbit Viewer)
+
 ## Running Locally
 The application currently runs in Python 3.14.11.  
 <br>
