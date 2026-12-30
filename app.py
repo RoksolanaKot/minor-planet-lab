@@ -3751,21 +3751,6 @@ with about_tab:
                     unsafe_allow_html=True
                 )
 
-        st.markdown(
-            """
-            <div style="
-                color: #7dd3fc;
-                font-size: 14px;
-                font-style: italic;
-                margin-top: 20px;
-                text-align: center;
-            ">
-                Exploring the Solar System, one asteroid at a time.
-            </div>
-            """,
-            unsafe_allow_html=True
-        )
-
         st.markdown("---")
 
    
