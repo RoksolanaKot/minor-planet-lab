@@ -105,7 +105,7 @@ The app should open in your default web browser - if not, copy and paste the loc
 If you find Minor Planet Lab useful in your research, outreach or education, please cite it as described in the [CITATION.cff](https://github.com/RoksolanaKot/minor-planet-lab/blob/main/CITATION.cff).
 
 ## Contact
-Minor Planet Lab is an independent project created by Maria Wicher, an amateur astronomer, citizen scientist and science communicator based in Poland. If you notice any possible bugs, inaccuracies or have ideas for further improvement, feel free to contact me via email (mariajozefinawicher@gmail.com) or on my social media profiles (X, Bluesky or Facebook).
+Minor Planet Lab is an independent project created by Maria Wicher, an amateur astronomer, citizen scientist and science communicator based in Poland. If you notice any possible bugs, inaccuracies or have ideas for further improvement, feel free to open an issue on GitHub (see [CONTRIBUTING.md](https://github.com/RoksolanaKot/minor-planet-lab/blob/main/CONTRIBUTING.md)) or contact me directly via email (mariajozefinawicher@gmail.com) or on my social media profiles (X, Bluesky or Facebook).
 
 
 <a href="mailto:mariajozefinawicher@gmail.com">
