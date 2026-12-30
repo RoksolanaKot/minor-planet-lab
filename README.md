@@ -18,7 +18,7 @@ Link to the application: https://minorplanetlab.streamlit.app/
 - **Interactive Orbit Viewer** - View all objects discovered in the monthly interval or selected populations - Solar System "reference" frame, orbital class filters.
 - **CSV Data Export** - Download the filtered dataset or the full monthly catalog.
 
-All plots can be downloaded as PNG files.
+All plots can be zoomed in (via scroll) and downloaded as PNG files.
 
 
 ## Getting Started
