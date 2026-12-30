@@ -3670,7 +3670,7 @@ with orbit_tab:
 
 
 st.caption(
-    "Minor Planet Lab | MPC + NASA/JPL SBDB | Python + Streamlit + Plotly"
+    "Minor Planet Lab | Created by Maria Wicher | MPC + JPL SBDB | Python + Streamlit + Plotly"
 )
 
 #about me
