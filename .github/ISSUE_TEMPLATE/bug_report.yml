@@ -1,1 +1,62 @@
-Welcome!
+name: 🪐 Bug Report / Data Issue
+description: Report a bug, API error, or inaccuracy in Minor Planet Lab
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **Minor Planet Lab**! Please fill out the details below so I can reproduce the issue.
+        Before you continue filling out this report, please take a moment to check that your bug has not been already reported on GitHub 
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Overview
+      description: A clear and concise description of the bug.
+      placeholder: 
+      required: true
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Affected Section
+      description: Which part of the application were you using?
+      options:
+        - "Dashboard (Overview / Rankings / Histograms)"
+        - "Dashboard (Discovery Statistics - MPC/WGSBN)"
+        - "Dashboard (Asteroid Catalog / Search)"
+        - "Orbit Viewer (3D Visualization / PNG Export)"
+        - "Sidebar (Month / Year / Class Filters / Cache)"
+        - "Other"
+    validations:
+      required: true
+
+ - type: textarea
+    id: description
+    attributes:
+      label: Expected behavior
+      description: Describe clearly what happened and what you expected to happen instead.
+      placeholder: 
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Tell me how to recreate the problem step by step.
+      value: |
+        1. Select month and year: '...'
+        2. Apply filter / click button: '...'
+        3. See error: '...'
+    validations:
+      required: true
+
+  - type: textarea
+    id: error_logs
+    attributes:
+      label: Error message or screenshots (optional)
+      description: Paste any Streamlit error traceback or drag and drop screenshots here.
+      render: shell
+    validations:
+      required: false
+
