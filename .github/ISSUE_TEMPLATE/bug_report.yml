@@ -1,19 +1,19 @@
- name: 🪐 Bug Report / Data Issue
-description: Report a bug, API error, or inaccuracy in Minor Planet Lab
+ name: "🪐 Bug Report / Data Issue"
+description: "Report a bug, API error, or inaccuracy in Minor Planet Lab"
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
         Thank you for helping improve **Minor Planet Lab**! Please fill out the details below so I can reproduce the issue.
-        Before you continue filling out this report, please take a moment to check that your bug has not been already reported on GitHub 
+        Before you continue filling out this report, please take a moment to check that your bug has not been already reported on GitHub.
 
   - type: textarea
     id: description
     attributes:
       label: Bug Overview
       description: A clear and concise description of the bug.
-      placeholder: 
+    validations:
       required: true
 
   - type: dropdown
@@ -31,12 +31,12 @@ body:
     validations:
       required: true
 
- - type: textarea
-    id: description
+  - type: textarea
+    id: expected_behavior
     attributes:
       label: Expected behavior
       description: Describe clearly what happened and what you expected to happen instead.
-      placeholder: 
+    validations:
       required: true
 
   - type: textarea
@@ -59,4 +59,3 @@ body:
       render: shell
     validations:
       required: false
-
