@@ -7,5 +7,6 @@ authors:
 title: "Minor Planet Lab"
 version: 1.0.0
 date-released: 2027-01-01
+license: MIT
 url: "https://minorplanetlab.streamlit.app/"
 repository-code: "https://github.com/RoksolanaKot/minor-planet-lab"
