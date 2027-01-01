@@ -1,4 +1,4 @@
-name: "🪐 Bug Report / Data Issue"
+name: "Bug Report"
 description: "Report a bug, API error, or inaccuracy in Minor Planet Lab"
 labels: ["bug"]
 body:
