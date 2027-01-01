@@ -22,10 +22,10 @@ body:
       label: Affected Section
       description: Which part of the application were you using?
       options:
-        - "Dashboard (Overview / Rankings / Histograms)"
-        - "Dashboard (Discovery Statistics - MPC/WGSBN)"
-        - "Dashboard (Asteroid Catalog / Search)"
-        - "Orbit Viewer (3D Visualization / PNG Export)"
+        - "Dashboard (Overview / Min–Max Extremes / Distributions)"
+        - "Dashboard (Discovery Statistics)"
+        - "Dashboard (Asteroid Catalog / Data Export)"
+        - "Orbit Viewer"
         - "Sidebar (Month / Year / Class Filters / Cache)"
         - "Other"
     validations:
@@ -35,7 +35,7 @@ body:
     id: expected_behavior
     attributes:
       label: Expected behavior
-      description: Describe clearly what happened and what you expected to happen instead.
+      description: A clear description of what you expected to happen.
     validations:
       required: true
 
@@ -56,6 +56,5 @@ body:
     attributes:
       label: Error message or screenshots (optional)
       description: Paste any Streamlit error traceback or drag and drop screenshots here.
-      render: shell
     validations:
       required: false
