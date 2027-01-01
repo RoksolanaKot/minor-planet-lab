@@ -3188,6 +3188,10 @@ with dashboard_tab:
                 FIELD_LABELS[field]
             )
 
+            st.markdown(
+                        "Scroll to zoom, drag to pan, double-click to reset, and hover over a bar to view interval and object count."
+                    )
+
             show_histogram(
                 df,
                 field
@@ -3199,6 +3203,9 @@ with dashboard_tab:
     st.divider()
     st.header(
         "Perihelion (q) – aphelion (Q) relationship")
+    st.markdown(
+            "Scroll to zoom, drag to pan, and hover over any point to view object details."
+        )    
     show_scatter_plot(df)
 
 
@@ -3206,6 +3213,9 @@ with dashboard_tab:
 
     st.divider()
     st.header("Inclination (i) vs. semi-major axis (a)")
+    st.markdown(
+            "Scroll to zoom, drag to pan, and hover over any point to view object details."
+        )
     show_orbital_relationship_plot(
         df,
         x_field="a",
@@ -3220,6 +3230,9 @@ with dashboard_tab:
 
     st.divider()
     st.header("Eccentricity (e) vs. semi-major axis (a)")
+    st.markdown(
+            "Scroll to zoom, drag to pan, and hover over any point to view object details."
+        )
     show_orbital_relationship_plot(
         df,
         x_field="a",
