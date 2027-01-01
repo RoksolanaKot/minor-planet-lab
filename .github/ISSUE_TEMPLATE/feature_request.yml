@@ -1,1 +1,49 @@
+name: "Feature Request"
+description: "Suggest a new feature or improvement for Minor Planet Lab"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for a new feature in **Minor Planet Lab**? Share your suggestion below!
+        Before submitting, please check existing issues to see if a similar idea has already been proposed.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Related Area
+      description: Which part of the application does your idea apply to?
+      options:
+        - "Dashboard (Overview / Min–Max Extremes / Distributions)"
+        - "Dashboard (Discovery Statistics)"
+        - "Dashboard (Asteroid Catalog / Data Export)"
+        - "Orbit Viewer"
+        - "Sidebar"
+        - "New Section / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem_or_need
+    attributes:
+      label: What problem or scientific need does this address?
+      description: Explain what is currently missing or difficult to analyze in the app.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Feature
+      description: Describe how you would like this feature to work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional Context
+      description: Add any other context about the problem here.
+    validations:
+      required: false
 
