@@ -3202,9 +3202,9 @@ with dashboard_tab:
 
     st.divider()
     st.header(
-        "Perihelion (q) – aphelion (Q) relationship")
+        "Perihelion (q) - aphelion (Q) relationship")
     st.markdown(
-            "Scroll to zoom, drag to pan, and hover over any point to view object details."
+            "Scroll to zoom, drag to pan, and hover over any point to view object details. Click an orbit type in the legend to hide/show a class (or double-click to isolate it)."
         )    
     show_scatter_plot(df)
 
@@ -3214,7 +3214,7 @@ with dashboard_tab:
     st.divider()
     st.header("Inclination (i) vs. semi-major axis (a)")
     st.markdown(
-            "Scroll to zoom, drag to pan, and hover over any point to view object details."
+            "Scroll to zoom, drag to pan, and hover over any point to view object details. Click an orbit type in the legend to hide/show a class (or double-click to isolate it)."
         )
     show_orbital_relationship_plot(
         df,
@@ -3231,7 +3231,7 @@ with dashboard_tab:
     st.divider()
     st.header("Eccentricity (e) vs. semi-major axis (a)")
     st.markdown(
-            "Scroll to zoom, drag to pan, and hover over any point to view object details."
+            "Scroll to zoom, drag to pan, and hover over any point to view object details. Click an orbit type in the legend to hide/show a class (or double-click to isolate it)."
         )
     show_orbital_relationship_plot(
         df,
